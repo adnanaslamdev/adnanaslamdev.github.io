@@ -1,27 +1,24 @@
-/*=============== EMAIL JS ===============*/
+/*=============== CONTACT FORM (opens a pre-filled email draft, no backend) ===============*/
+const CONTACT_EMAIL = 'contactadnanaslam@proton.me'
+
 const contactForm = document.getElementById('contact-form'),
     contactMessage = document.getElementById('contact-message')
 
 const sendEmail = (e) => {
     e.preventDefault()
 
-    emailjs.sendForm('service_etqtyfa', 'template_uqcrhpn', '#contact-form', 'INBgFI8K00ax6aUPS')
+    const data = new FormData(contactForm)
+    const name = data.get('user_name').trim(),
+        email = data.get('user_email').trim(),
+        type = data.get('project_type'),
+        message = data.get('user_message').trim()
 
-        .then(() => {
-            contactMessage.textContent = 'Message sent successfully ✅'
+    const subject = `Project inquiry: ${type} (${name})`
+    const body = `Hi Adnan,\n\n${message}\n\n---\nName: ${name}\nEmail: ${email}\nProject type: ${type}`
 
-            setTimeout(() => {
-                contactMessage.textContent = ''
-            }, 5000)
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 
-            contactForm.reset()
-        }, () => {
-            contactMessage.textContent = 'Message not sent (service error) ❌'
-
-            setTimeout(() => {
-                contactMessage.textContent = ''
-            }, 5000)
-        })
+    contactMessage.textContent = 'Opening your email app with a draft. If nothing opens, email me directly at ' + CONTACT_EMAIL
 }
 contactForm.addEventListener('submit', sendEmail)
 
@@ -29,7 +26,7 @@ contactForm.addEventListener('submit', sendEmail)
 const scrollUp = () => {
     const scrollUp = document.getElementById('scroll-up')
     // When the scroll is higher than 350 viewport height, add the show-scroll class to the a tag with the scrollup class
-    this.scrollY >= 350 ? scrollUp.classList.add('show-scroll')
+    window.scrollY >= 350 ? scrollUp.classList.add('show-scroll')
         : scrollUp.classList.remove('show-scroll')
 }
 window.addEventListener('scroll', scrollUp)
@@ -45,7 +42,9 @@ const scrollActive = () => {
         const sectionHeight = current.offsetHeight,
             sectionTop = current.offsetTop - 58,
             sectionId = current.getAttribute('id'),
-            sectionsClass = document.querySelector('.nav__list a[href*=' + sectionId + ']')
+            sectionsClass = document.querySelector('.nav__list a[href="#' + sectionId + '"]')
+
+        if (!sectionsClass) return
 
         if (scrollDown > sectionTop && scrollDown <= sectionTop + sectionHeight) {
             sectionsClass.classList.add('active-link')
@@ -66,8 +65,8 @@ const sr = ScrollReveal({
     // reset: true
 })
 
-sr.reveal('.perfil, .contact__form')
+sr.reveal('.perfil, .contact__form, .contact__links')
 sr.reveal('.info', { origin: 'left', delay: 800 })
 sr.reveal('.skills', { origin: 'left', delay: 1000 })
-sr.reveal('.about', { origin: 'right', delay: 1200 })
-sr.reveal('.projects__card, .services__card, .experience__card', { interval: 100 })
+sr.reveal('.reach', { origin: 'right', delay: 1200 })
+sr.reveal('.projects__card, .services__card, .experience__card, .about__card', { interval: 100 })

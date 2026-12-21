@@ -3,42 +3,61 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Adnan Aslam | Senior Mobile Developer, Android & KMP</title>
+    <meta name="description"
+        content="Adnan Aslam is a Senior Mobile Developer (Android, Kotlin, Jetpack Compose, KMP/CMP) with 5+ years of experience, including a GPS Navigation app with 1M+ downloads. Open to remote work and relocation.">
+    <meta name="author" content="Adnan Aslam">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Adnan Aslam">
+    <meta property="og:title" content="Adnan Aslam | Senior Mobile Developer, Android & KMP">
+    <meta property="og:description"
+        content="I build fast, reliable mobile apps, from GPS navigation to AI tools, and ship them to Google Play. Open to remote work and relocation.">
+    <meta property="og:url" content="https://adnanaslamdev.github.io/">
+    <meta property="og:image" content="https://adnanaslamdev.github.io/assets/img/profile_about.png">
+    <meta property="og:image:alt" content="Portrait of Adnan Aslam, Senior Mobile Developer">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="shortcut icon" href="assets/img/logo.svg" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
     <link rel="stylesheet" href="style.css">
-    <title>Adnan Aslam</title>
 </head>
 
 <body>
 
     <!--==================== NAV ====================-->
-    <nav class="nav">
+    <nav class="nav" aria-label="Main navigation">
         <ul class="nav__list">
             <li>
-                <a href="#home" title="Home" class="nav__link active-link">
+                <a href="#home" title="Home" aria-label="Home" class="nav__link active-link">
                     <i class="ri-home-line"></i>
                 </a>
             </li>
             <li>
-                <a href="#projects" title="Projects" class="nav__link">
+                <a href="#work" title="Work" aria-label="Work" class="nav__link">
                     <i class="ri-folder-line"></i>
                 </a>
             </li>
             <li>
-                <a href="#services" title="Services" class="nav__link">
+                <a href="#services" title="Services" aria-label="Services" class="nav__link">
                     <i class="ri-file-edit-line"></i>
                 </a>
             </li>
             <li>
-                <a href="#experience" title="Experience" class="nav__link">
+                <a href="#experience" title="Experience" aria-label="Experience" class="nav__link">
                     <i class="ri-honour-line"></i>
                 </a>
             </li>
             <li>
-                <a href="#contact" title="Contact" class="nav__link">
+                <a href="#about" title="About" aria-label="About" class="nav__link">
+                    <i class="ri-user-3-line"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#contact" title="Contact" aria-label="Contact" class="nav__link">
                     <i class="ri-send-plane-line"></i>
                 </a>
             </li>
@@ -52,14 +71,15 @@
             <div class="home__container container grid">
                 <!--===== PERFIL =====-->
                 <div class="perfil">
-                    <img src="assets/img/me_0.png" alt="image" class="perfil__img">
+                    <img src="assets/img/me_0.png" alt="Adnan Aslam, Senior Mobile Developer" class="perfil__img">
 
                     <div class="perfil__data">
                         <h1 class="perfil__name">Adnan <br> Aslam</h1>
+                        <p class="perfil__role">Senior Mobile Developer, Android &amp; Kotlin/Compose Multiplatform</p>
 
                         <div class="perfil__buttons">
-                            <a href="#projects" class="button">Projects</a>
-                            <a href="#services" class="button button__black">Services</a>
+                            <a href="#contact" class="button">Discuss your project</a>
+                            <a href="#work" class="button button__black">View my work</a>
                         </div>
                     </div>
                 </div>
@@ -67,60 +87,104 @@
 
                 <!--===== INFO =====-->
                 <div class="info">
-                    <div class="info__data">
-                        <div class="info__circle"></div>
-                        <h1 class="info__name">Adnan Aslam</h1>
-                    </div>
-
                     <div class="info__image">
-                        <img src="assets/img/profile_about.png" alt="image" class="info__img">
+                        <img src="assets/img/profile_about.png" alt="Adnan Aslam working as a mobile developer"
+                            class="info__img">
                     </div>
 
                     <p class="info__description">
-                        Passionate about building full-stack mobile applications with sleek, engaging, and user-friendly
-                        interfaces, aiming to create impactful user experiences.
+                        I build fast, reliable mobile apps, from GPS navigation to AI tools, and ship them to Google
+                        Play.
                     </p>
+
+                    <ul class="info__stats">
+                        <li class="info__stat">
+                            <strong>5+</strong>
+                            <span>Years Experience</span>
+                        </li>
+                        <li class="info__stat">
+                            <strong>1M+</strong>
+                            <span>GPS App Downloads</span>
+                        </li>
+                        <li class="info__stat info__stat--wide">
+                            <i class="ri-earth-line"></i>
+                            <span>Open to Remote &amp; Relocation</span>
+                        </li>
+                    </ul>
 
                     <a href="assets/pdf/AdnanAslam.pdf" download target="_blank" class="button button__black">Download
                         CV</a>
                 </div>
 
 
-                <!--===== ABOUT =====-->
-                <div class="about">
-                    <div class="about__name">
-                        Adnan Aslam <b> Mobile App Developer</b>
+                <!--===== REACH =====-->
+                <div class="reach">
+                    <div class="reach__top">
+                        <span class="reach__badge"><span class="reach__dot" aria-hidden="true"></span>Available for
+                            freelance &amp; remote roles</span>
+                        <p class="reach__stack">Android &middot; Kotlin &middot; Compose Multiplatform</p>
                     </div>
 
-                    <p class="about__description">
-                        Located in Islamabad, Pakistan, I have several years of experience in mobile application
-                        development, carrying out several successful projects.
-                    </p>
+                    <div class="reach__main">
+                    <div class="reach__name">
+                        Islamabad, Pakistan
+                        <b>Open to remote work and relocation (visa sponsorship welcome)</b>
+                    </div>
 
-                    <div class="about__social">
-                        <a href="https://www.linkedin.com/in/adnanaslamdev/" target="_blank" class="about__link">
+                    <div class="reach__social">
+                        <a href="https://www.linkedin.com/in/adnanaslamdev/" target="_blank" rel="noopener"
+                            class="reach__link" aria-label="LinkedIn" title="LinkedIn">
                             <i class="ri-linkedin-box-line"></i>
                         </a>
-                        <a href="https://github.com/adnanaslamdev" target="_blank" class="about__link">
+                        <a href="https://github.com/adnanaslamdev" target="_blank" rel="noopener" class="reach__link"
+                            aria-label="GitHub" title="GitHub">
                             <i class="ri-github-line"></i>
                         </a>
-                        <a href="https://wa.me/03095221463" target="_blank" class="about__link">
+                        <a href="https://wa.me/923095221463" target="_blank" rel="noopener" class="reach__link"
+                            aria-label="WhatsApp" title="WhatsApp">
                             <i class="ri-whatsapp-line"></i>
                         </a>
-                        <!-- <a href="" target="_blank" class="about__link">
+                        <a href="mailto:contactadnanaslam@proton.me" class="reach__link" aria-label="Email"
+                            title="Email">
                             <i class="ri-mail-line"></i>
-                        </a> -->
+                        </a>
                     </div>
 
-                    <div class="about__image">
-                        <img src="assets/img/me_1.png" alt="" class="about__img">
+                    <div class="reach__social">
+                        <a href="https://www.upwork.com/freelancers/~01541caca20df0cac0?mp_source=share" target="_blank" rel="noopener" class="reach__link" aria-label="Upwork"
+                            title="Upwork">
+                            <img src="assets/img/upwork.svg" alt="" class="reach__icon">
+                        </a>
                     </div>
 
-                    <p class="about__note">
-                        Feel free to reach out via email—I'd be happy to connect and respond!
+                    <div class="reach__image">
+                        <img src="assets/img/me_1.png" alt="Adnan Aslam smiling, half-length portrait"
+                            class="reach__img">
+                    </div>
+
+                    <p class="reach__note">
+                        Have an app idea or an existing app that needs work? Tell me about it.
                     </p>
 
                     <a href="#contact" class="button">Contact Me</a>
+                    </div>
+
+                    <div class="reach__bottom">
+                        <p class="reach__hobby-title">
+                            <svg class="reach__hobby-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <path d="M6 12h4M8 10v4M15 13h.01M18 11h.01" />
+                                <path
+                                    d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+                            </svg>
+                            Off the clock
+                        </p>
+                        <p class="reach__hobby">
+                            Gamer at heart. I love PC hardware and daydreaming about the perfect gaming rig. One day
+                            I'll build my own.
+                        </p>
+                    </div>
                 </div>
 
 
@@ -129,158 +193,249 @@
                     <h2 class="skills__title">Skills</h2>
 
                     <div class="skills__items">
-                        <img src="assets/img/android.svg" alt="image" class="skills__item">
-                        <img src="assets/img/jetpack_compose.svg" alt="image" class="skills__item">
-                        <img src="assets/img/kotlin.svg" alt="image" class="skills__item">
-                        <img src="assets/img/java-4.svg" alt="image" class="skills__item">
-                        <img src="assets/img/skills-figma.svg" alt="image" class="skills__item">
-                        <img src="assets/img/skills-git.svg" alt="image" class="skills__item">
-                        <img src="assets/img/skills-github.svg" alt="image" class="skills__item">
-                        <img src="assets/img/python.svg" alt="image" class="skills__item">
-                        <img src="assets/img/flask.svg" alt="image" class="skills__item">
-                        <img src="assets/img/nodejs-icon.svg" alt="image" class="skills__item">
+                        <img src="assets/img/android.svg" alt="Android" class="skills__item">
+                        <img src="assets/img/jetpack_compose.svg" alt="Jetpack Compose" class="skills__item">
+                        <img src="assets/img/kotlin.svg" alt="Kotlin" class="skills__item">
+                        <img src="assets/img/java-4.svg" alt="Java" class="skills__item">
+                        <img src="assets/img/skills-figma.svg" alt="Figma" class="skills__item">
+                        <img src="assets/img/skills-git.svg" alt="Git" class="skills__item">
+                        <img src="assets/img/skills-github.svg" alt="GitHub" class="skills__item">
+                        <img src="assets/img/python.svg" alt="Python" class="skills__item">
+                        <img src="assets/img/spring-boot.svg" alt="Spring Boot" title="Spring Boot" class="skills__item">
+                        <img src="assets/img/nodejs-icon.svg" alt="Node.js" class="skills__item">
                     </div>
 
                     <div class="skills__description">
                         Visit the projects section to see the work done with these technologies.
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <!--==================== PROJECTS ====================-->
-        <section class="projects section" id="projects">
-            <h2 class="section__title">RECENT PROJECTS</h2>
+        <!--==================== WORK ====================-->
+        <section class="projects section" id="work">
+            <h2 class="section__title">SELECTED WORK</h2>
 
             <div class="projects__container container grid">
+                <!-- a) GPS Navigation (NeveTech) -->
                 <article class="projects__card">
-                    <a href="#" target="_blank" class="projects__image">
-                        <img src="assets/projects/project_0.png" alt="image" class="projects__img">
+                    <a href="https://play.google.com/store/apps/details?id=com.livenavigation.location.roadmap.satellitemap.voiceroute.liveearthmap"
+                        target="_blank" rel="noopener" class="projects__image" tabindex="-1">
+                        <img src="assets/projects/gps-navigation.png"
+                            alt="Screens of the GPS Navigation app: route finder, satellite map tools and a Seven Wonders gallery"
+                            class="projects__img" loading="lazy" decoding="async">
                     </a>
 
                     <div class="projects__data">
-                        <h3 class="projects__name">AR Drawing</h3>
+                        <span class="projects__tag">Navigation &middot; NeveTech</span>
+                        <h3 class="projects__name">GPS Navigation</h3>
+                        <p class="projects__role">My role: Android Developer, rebuilt the app from scratch</p>
                         <p class="projects__description">
-                            AR Drawing combines creativity with augmented reality, allowing users to draw, sketch, and
-                            design in 3D spaces. Transform your surroundings into a canvas and bring your ideas to life
-                            like never before!
+                            Rebuilt from scratch, now at 1M+ downloads with a reduced crash rate. Satellite view, 3D
+                            maps, voice turn-by-turn navigation and live traffic.
                         </p>
 
-                        <div class="projects__skills">
-                            <img src="assets/img/android.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/jetpack_compose.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/kotlin.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/skills-figma.svg" alt="image" class="projects__skill">
-                        </div>
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><img src="assets/img/skills-figma.svg" alt="" class="chip__icon">Figma</li>
+                        </ul>
 
-                        <!-- <a href="#" target="_blank" class="projects__button">
-                            <i class="ri-link"></i>
-                            <span>Visit Projects</span>
-                        </a> -->
-                        <div class="projects__button">
+                        <a href="https://play.google.com/store/apps/details?id=com.livenavigation.location.roadmap.satellitemap.voiceroute.liveearthmap"
+                            target="_blank" rel="noopener" class="projects__button">
+                            <i class="ri-google-play-line"></i>
+                            <span>View on Google Play</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- c) Health Data Tracker -->
+                <article class="projects__card">
+                    <a href="https://play.google.com/store/apps/details?id=com.amghubstudio.health.tracker.blood.pressure.sugar.monitor"
+                        target="_blank" rel="noopener" class="projects__image" tabindex="-1">
+                        <img src="assets/projects/health-tracker.png"
+                            alt="Health Data Tracker screens: heart rate measurement, hydration tracker and step counter"
+                            class="projects__img" loading="lazy" decoding="async">
+                    </a>
+
+                    <div class="projects__data">
+                        <span class="projects__tag">Health &amp; Fitness &middot; 5K+ downloads</span>
+                        <h3 class="projects__name">Health Data Tracker &amp; Monitor</h3>
+                        <p class="projects__role">My role: Android Developer</p>
+                        <p class="projects__description">
+                            5K+ downloads. Log health metrics, build healthy habits and get wellness tips, with
+                            AI-powered analytics to support informed health decisions.
+                        </p>
+
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><img src="assets/img/jetpack_compose.svg" alt="" class="chip__icon">Jetpack Compose</li>
+                            <li><img src="assets/img/skills-figma.svg" alt="" class="chip__icon">Figma</li>
+                        </ul>
+
+                        <a href="https://play.google.com/store/apps/details?id=com.amghubstudio.health.tracker.blood.pressure.sugar.monitor"
+                            target="_blank" rel="noopener" class="projects__button">
+                            <i class="ri-google-play-line"></i>
+                            <span>View on Google Play</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- d) AI Background Remover -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <img src="assets/projects/ai-background-remover.jpeg"
+                            alt="AI Background Eraser app screens: tool menu, cartoon generator and manual background editing"
+                            class="projects__img" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="projects__data">
+                        <span class="projects__tag">AI &middot; Photo Editing</span>
+                        <h3 class="projects__name">AI Background Remover</h3>
+                        <p class="projects__role">My role: Android Developer</p>
+                        <p class="projects__description">
+                            Automatically detects and removes photo backgrounds using Google ML Kit. Brush and magic
+                            wand tools allow fine-grained manual edits, plus background replacement with custom images
+                            or colors.
+                        </p>
+
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><i class="ri-brain-line chip__icon"></i>Google ML Kit</li>
+                            <li><img src="assets/img/skills-figma.svg" alt="" class="chip__icon">Figma</li>
+                        </ul>
+
+                        <a href="https://play.google.com/store/apps/details?id=com.aibackgroundremover.bg.eraser&amp;hl=en&amp;gl=US"
+                            target="_blank" rel="noopener" class="projects__button">
+                            <i class="ri-google-play-line"></i>
+                            <span>View on Google Play</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- e) AI Facelabz -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <img src="assets/projects/ai-facelabz.jpeg"
+                            alt="AI Facelabz photo editor screens: avatar styles, cartoon generator and object remover"
+                            class="projects__img" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="projects__data">
+                        <span class="projects__tag">AI &middot; Photo Editing</span>
+                        <h3 class="projects__name">AI Facelabz: Photo Editor &amp; AI Art</h3>
+                        <p class="projects__role">My role: Android Developer</p>
+                        <p class="projects__description">
+                            AI-powered photo editor with an avatar generator, Disney-style art, cartoon and anime
+                            transformations, object remover and sky replacement.
+                        </p>
+
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><img src="assets/img/jetpack_compose.svg" alt="" class="chip__icon">Jetpack Compose</li>
+                            <li><i class="ri-sparkling-2-line chip__icon"></i>AI APIs</li>
+                            <li><img src="assets/img/skills-figma.svg" alt="" class="chip__icon">Figma</li>
+                        </ul>
+
+                        <div class="projects__button projects__status">
+                            <i class="ri-lock-line"></i>
+                            <span>Unpublished</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- f) Quran & Qibla Finder -->
+                <article class="projects__card">
+                    <a href="https://play.google.com/store/apps/details?id=com.dl.islamic.apps.quran" target="_blank"
+                        rel="noopener" class="projects__image" tabindex="-1">
+                        <img src="assets/projects/quran-qibla-finder.png"
+                            alt="Quran and Qibla Finder screens: compass, Al Fatiha reader with translation and the surah list"
+                            class="projects__img" loading="lazy" decoding="async">
+                    </a>
+
+                    <div class="projects__data">
+                        <span class="projects__tag">Lifestyle</span>
+                        <h3 class="projects__name">Quran &amp; Qibla Finder</h3>
+                        <p class="projects__role">My role: Android Developer</p>
+                        <p class="projects__description">
+                            Quran reading app with a Qibla direction finder.
+                        </p>
+
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><img src="assets/img/jetpack_compose.svg" alt="" class="chip__icon">Jetpack Compose</li>
+                        </ul>
+
+                        <a href="https://play.google.com/store/apps/details?id=com.dl.islamic.apps.quran"
+                            target="_blank" rel="noopener" class="projects__button">
+                            <i class="ri-google-play-line"></i>
+                            <span>View on Google Play</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- g) Gallery App (unpublished) -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <img src="assets/projects/gallery-app.png"
+                            alt="Gallery app screens: explore tools, photo editor with effects and the album view"
+                            class="projects__img" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="projects__data">
+                        <span class="projects__tag">Photo Editing</span>
+                        <h3 class="projects__name">Gallery App (unpublished)</h3>
+                        <p class="projects__role">My role: Android Developer</p>
+                        <p class="projects__description">
+                            A complete photo editor and gallery app built with Jetpack Compose and Google ML Kit.
+                        </p>
+
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><img src="assets/img/jetpack_compose.svg" alt="" class="chip__icon">Jetpack Compose</li>
+                            <li><i class="ri-brain-line chip__icon"></i>Google ML Kit</li>
+                        </ul>
+
+                        <div class="projects__button projects__status">
+                            <i class="ri-lock-line"></i>
+                            <span>Unpublished</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- h) AR Drawing (in progress) -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <img src="assets/projects/ar-drawing.png"
+                            alt="AR Drawing app screens: onboarding, sketch and trace modes, settings and drawing categories"
+                            class="projects__img" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="projects__data">
+                        <span class="projects__tag">AR &middot; Creative</span>
+                        <h3 class="projects__name">AR Drawing</h3>
+                        <p class="projects__role">My role: Lead Android Developer</p>
+                        <p class="projects__description">
+                            Combines creativity with augmented reality, letting users draw, sketch and design in 3D
+                            spaces. Turn your surroundings into a canvas.
+                        </p>
+
+                        <ul class="projects__skills">
+                            <li><img src="assets/img/android.svg" alt="" class="chip__icon">Android</li>
+                            <li><img src="assets/img/jetpack_compose.svg" alt="" class="chip__icon">Jetpack Compose</li>
+                            <li><img src="assets/img/kotlin.svg" alt="" class="chip__icon">Kotlin</li>
+                            <li><img src="assets/img/skills-figma.svg" alt="" class="chip__icon">Figma</li>
+                        </ul>
+
+                        <div class="projects__button projects__status">
                             <i class="ri-progress-1-line"></i>
                             <span>In Progress...</span>
                         </div>
-                    </div>
-                </article>
-                <article class="projects__card">
-                    <a href="#" target="_blank" class="projects__image">
-                        <img src="assets/projects/project_1.png" alt="image" class="projects__img">
-                    </a>
-
-                    <div class="projects__data">
-                        <h3 class="projects__name">Health Data Tracker & Monitor</h3>
-                        <p class="projects__description">
-                            Developed Health Data Tracker, an intuitive app for logging health metrics, building
-                            healthy habits, and accessing expert wellness tips. Features AI-powered analytics to support
-                            informed health decisions.
-                        </p>
-
-                        <div class="projects__skills">
-                            <img src="assets/img/android.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/jetpack_compose.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/kotlin.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/skills-figma.svg" alt="image" class="projects__skill">
-                        </div>
-
-                        <a href="https://play.google.com/store/apps/details?id=com.amghubstudio.health.tracker.blood.pressure.sugar.monitor"
-                            target="_blank" class="projects__button">
-                            <i class="ri-link"></i>
-                            <span>Visit Projects</span>
-                        </a>
-                    </div>
-                </article>
-                <article class="projects__card">
-                    <a href="#" target="_blank" class="projects__image">
-                        <img src="assets/projects/project_2.png" alt="image" class="projects__img">
-                    </a>
-
-                    <div class="projects__data">
-                        <h3 class="projects__name">Satellite View GPS Navigation</h3>
-                        <p class="projects__description">
-                            Built Satellite View GPS Navigation, a feature-rich navigation app providing live satellite
-                            maps, voice-guided navigation, and real-time traffic updates. Includes tools like GPS
-                            speedometer, area measurement, and route finder for seamless travel and exploration.
-                        </p>
-
-                        <div class="projects__skills">
-                            <img src="assets/img/android.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/kotlin.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/skills-figma.svg" alt="image" class="projects__skill">
-                        </div>
-
-                        <a href="https://play.google.com/store/apps/details?id=com.livenavigation.location.roadmap.satellitemap.voiceroute.liveearthmap"
-                            target="_blank" class="projects__button">
-                            <i class="ri-link"></i>
-                            <span>Visit Projects</span>
-                        </a>
-                    </div>
-                </article>
-                <article class="projects__card">
-                    <a href="#" target="_blank" class="projects__image">
-                        <img src="assets/projects/project_3.jpeg" alt="image" class="projects__img">
-                    </a>
-
-                    <div class="projects__data">
-                        <h3 class="projects__name">AI Facelabz — Photo Editor & AI Art Generator</h3>
-                        <p class="projects__description">
-                            Built AI Facelabz, a powerful AI-powered photo editing app featuring Avatar Generator, Disney-style art, Cartoon & Anime transformations, Object Remover, and Sky Replacement. Integrated multiple AI and image processing features into a seamless, intuitive editing experience with a clean purple-themed UI.
-                        </p>
-
-                        <div class="projects__skills">
-                            <img src="assets/img/android.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/kotlin.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/skills-figma.svg" alt="image" class="projects__skill">
-                        </div>
-
-                        <a href="#" target="_blank" class="projects__button">
-                            <i class="ri-link"></i>
-                            <span>Visit Projects</span>
-                        </a>
-                    </div>
-                </article>
-                <article class="projects__card">
-                    <a href="#" target="_blank" class="projects__image">
-                        <img src="assets/projects/project_4.jpeg" alt="image" class="projects__img">
-                    </a>
-
-                    <div class="projects__data">
-                        <h3 class="projects__name">AI Background Remover — Image Editing App</h3>
-                        <p class="projects__description">
-                            Built an AI-powered background removal app that automatically detects and removes backgrounds from photos using Google ML Kit. Implemented manual editing tools including a brush tool and magic wand for fine-grained control, along with background replacement with custom images or colors.
-                        </p>
-
-                        <div class="projects__skills">
-                            <img src="assets/img/android.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/kotlin.svg" alt="image" class="projects__skill">
-                            <img src="assets/img/skills-figma.svg" alt="image" class="projects__skill">
-                        </div>
-
-                        <a href="#" target="_blank" class="projects__button">
-                            <i class="ri-link"></i>
-                            <span>Visit Projects</span>
-                        </a>
                     </div>
                 </article>
             </div>
@@ -297,61 +452,56 @@
                         <i class="ri-code-box-line"></i>
                     </div>
 
-                    <h3 class="services__name">Mobile App Development</h3>
-                    <div class="services__description">
-                        Design and develop custom mobile applications for both iOS and Android platforms using the
-                        latest technologies to ensure a seamless and user-friendly experience.
-                    </div>
+                    <h3 class="services__name">Android App Development</h3>
+                    <p class="services__description">
+                        Native Android apps built with Kotlin and Jetpack Compose, from first screen to Play Store
+                        release.
+                    </p>
+                    <ul class="services__list">
+                        <li>Kotlin, Jetpack Compose, Clean Architecture / MVVM</li>
+                        <li>Hilt, Coroutines / Flow, Firebase</li>
+                        <li>Maps and Mapbox integration</li>
+                        <li>App Design &amp; UI/UX</li>
+                    </ul>
+                    <a href="#contact" class="services__cta">Discuss your app <i class="ri-arrow-right-line"></i></a>
                 </article>
-                <!--<article class="services__card">
-                    <div class="services__icon">
-                        <div class="services__circle"></div>
-                        <i class="ri-server-line"></i>
-                    </div>
 
-                    <h3 class="services__name">Backend Development</h3>
-                    <div class="services__description">
-                        Create robust and scalable back-end solutions with secure API development and seamless database
-                        integration to support your mobile app’s functionality.
-                    </div>
-                </article>-->
                 <article class="services__card">
                     <div class="services__icon">
                         <div class="services__circle"></div>
-                        <!-- <i class="ri-pen-nib-line"></i> -->
-                        <i class="ri-brush-line"></i>
+                        <i class="ri-code-s-slash-line"></i>
                     </div>
 
-                    <h3 class="services__name">App Design & UI/UX</h3>
-                    <div class="services__description">
-                        Craft stunning mobile interfaces with intuitive designs that enhance user experience and
-                        engagement, ensuring an aesthetically pleasing and easy-to-navigate app.
-                    </div>
+                    <h3 class="services__name">Cross-Platform Apps</h3>
+                    <p class="services__description">
+                        Share code across platforms to reach more users with one team and one codebase.
+                    </p>
+                    <ul class="services__list">
+                        <li>Kotlin Multiplatform (KMP)</li>
+                        <li>Compose Multiplatform (CMP)</li>
+                        <li>Flutter</li>
+                    </ul>
+                    <a href="#contact" class="services__cta">Discuss your app <i class="ri-arrow-right-line"></i></a>
                 </article>
+
                 <article class="services__card">
                     <div class="services__icon">
                         <div class="services__circle"></div>
                         <i class="ri-refresh-line"></i>
                     </div>
 
-                    <h3 class="services__name">App Maintenance & Updates</h3>
-                    <div class="services__description">
-                        Provide ongoing maintenance and regular updates to keep your app running smoothly, addressing
-                        bugs, improving performance, and introducing new features.
-                    </div>
+                    <h3 class="services__name">App Maintenance, Performance &amp; Crash Fixes</h3>
+                    <p class="services__description">
+                        Keep an existing app stable, fast and up to date.
+                    </p>
+                    <ul class="services__list">
+                        <li>Stability and crash fixes</li>
+                        <li>UI fixes and improvements</li>
+                        <li>API integration</li>
+                        <li>Play Store releases</li>
+                    </ul>
+                    <a href="#contact" class="services__cta">Get your app fixed <i class="ri-arrow-right-line"></i></a>
                 </article>
-                <!--<article class="services__card">
-                    <div class="services__icon">
-                        <div class="services__circle"></div>
-                        <i class="ri-code-s-slash-line"></i>
-                    </div>
-
-                    <h3 class="services__name">Cross-Platform Development</h3>
-                    <div class="services__description">
-                        Develop efficient cross-platform mobile apps using Flutter, reducing time and cost while
-                        ensuring performance across devices.
-                    </div>
-                </article>-->
             </div>
         </section>
 
@@ -359,84 +509,178 @@
         <section class="experience section" id="experience">
             <h2 class="section__title">WORK EXPERIENCE</h2>
 
-            <div class="experience__container container grid">
-                <article class="experience__card">
-                    <h2 class="experience__company">NeveTech Pvt. Ltd.</h2>
-
+            <ol class="experience__container container">
+                <li class="experience__card">
                     <div class="experience__data">
-                        <h3 class="experience__profession">Android developer</h3>
-                        <span class="experience__date">08/23 - Present</span>
+                        <h3 class="experience__company">NeveTech (Pvt) Ltd</h3>
+                        <p class="experience__profession">Android Developer</p>
+                        <span class="experience__date">Aug 2023 &ndash; Dec 2026</span>
                         <p class="experience__description">
-                            I have developed several key applications, including GPS navigation tools, an Art Generator,
-                            a File Sharing platform, and an AI Background Remover, all enhancing the company’s core
-                            products. I also maintain and update existing apps for optimal performance. Currently, I am
-                            leading the development of an AR Drawing application.
+                            Rebuilt the GPS Navigation app (1M+ downloads, lower crash rate). Also built an AI Art
+                            Generator, a File Sharing app and the AI Background Remover.
                         </p>
                     </div>
-                </article>
-                <article class="experience__card">
-                    <h2 class="experience__company">Metex Labz</h2>
-
+                </li>
+                <li class="experience__card">
                     <div class="experience__data">
-                        <h3 class="experience__profession">Android developer</h3>
+                        <h3 class="experience__company">Metex Labz Pvt. Ltd.</h3>
+                        <p class="experience__profession">Android Developer</p>
                         <span class="experience__date">04/23 - 08/23</span>
                         <p class="experience__description">
-                            I have created a variety of applications, including an AI Art Generator, Status Saver, GPS
-                            Navigation with Mapbox, Photo Editor, and a Face Filter app. I integrated advanced
-                            functionalities using APIs and worked on the full development cycle, from planning and
-                            designing to coding, testing, and deployment. I also collaborated with cross-functional
-                            teams to deliver high-quality applications on time.
+                            Built an AI Art Generator, Status Saver, Photo Editor and Face Filter app. Integrated
+                            third-party AI/media APIs and owned Play Store releases.
                         </p>
                     </div>
-                </article>
-                <article class="experience__card">
-                    <h2 class="experience__company">Hura Technologies</h2>
-
+                </li>
+                <li class="experience__card">
                     <div class="experience__data">
-                        <h3 class="experience__profession">Android developer</h3>
-                        <span class="experience__date">08/22 - 04/23</span>
+                        <h3 class="experience__company">Hura Technologies</h3>
+                        <p class="experience__profession">Android Developer</p>
+                        <span class="experience__date">Aug 2022 &ndash; Apr 2023</span>
                         <p class="experience__description">
-                            I developed several Android applications, including Qibla Direction Finder, Icon Changer,
-                            Wifi Analyzer, Call Theme Changer, Background Remover, Photo Editor, and Gif Editor. I also
-                            maintained and updated existing apps to improve performance and user experience.
-                            Additionally, I led the development of a Sketching app from concept to deployment and
-                            incorporated user feedback to continuously enhance features and usability.
+                            Built Android apps including a WiFi Analyzer and a Qibla Direction Finder.
                         </p>
                     </div>
-                </article>
-                <article class="experience__card">
-                    <h2 class="experience__company">Lighthouse Development</h2>
-
+                </li>
+                <li class="experience__card">
                     <div class="experience__data">
-                        <h3 class="experience__profession">Junior Android developer</h3>
-                        <span class="experience__date">09/21 - 08/22</span>
+                        <h3 class="experience__company">Lighthouse Development</h3>
+                        <p class="experience__profession">Android &amp; Flutter Developer</p>
+                        <span class="experience__date">Sep 2021 &ndash; Aug 2022</span>
                         <p class="experience__description">
-                            I developed an inventory system for a local business and a redistribution navigation helper
-                            using Google Maps. I gained experience in both Android and Flutter development and
-                            collaborated with senior developers to improve functionality and user experience. Through my
-                            technical skills and initiative, I successfully transitioned from an intern to a junior
-                            developer role.
+                            Built an inventory system for a local business and a Google Maps navigation helper in
+                            Android and Flutter.
                         </p>
                     </div>
-                </article>
+                </li>
+            </ol>
+        </section>
+
+        <!--==================== ABOUT ====================-->
+        <section class="about section" id="about">
+            <h2 class="section__title">ABOUT ME</h2>
+
+            <div class="about__container container grid">
+                <div class="about__card">
+                    <h3 class="about__heading">Hi, I'm Adnan</h3>
+                    <p class="about__bio">
+                        I'm an Android developer with 5+ years of experience building apps in Kotlin and Jetpack
+                        Compose, and I now also work with Kotlin and Compose Multiplatform. I use Clean Architecture so
+                        apps stay fast, testable and easy to maintain. My work ranges from a GPS navigation app with 1M+
+                        downloads to AI photo tools. I use an AI-assisted workflow with Claude Code to move faster
+                        without lowering the quality bar.
+                    </p>
+
+                    <h3 class="about__heading">Education</h3>
+                    <p class="about__text">
+                        <strong>BSc Information Technology</strong><br>
+                        University of Sargodha, 2016 &ndash; 2020
+                    </p>
+
+                    <h3 class="about__heading">Certifications</h3>
+                    <ul class="about__list">
+                        <li>Claude Code in Action (Anthropic, 2026)</li>
+                        <li>Introduction to Agent Skills (Anthropic, 2026)</li>
+                    </ul>
+
+                    <h3 class="about__heading">Languages</h3>
+                    <p class="about__text">Urdu (native) &middot; Punjabi (native) &middot; English (C1)</p>
+                </div>
+
+                <div class="about__card">
+                    <h3 class="about__heading">Skills</h3>
+
+                    <h4 class="about__group">Android</h4>
+                    <ul class="chips">
+                        <li>Kotlin</li>
+                        <li>Java</li>
+                        <li>Jetpack Compose</li>
+                        <li>Coroutines/Flow</li>
+                        <li>Hilt/Koin</li>
+                        <li>Retrofit/Ktor</li>
+                        <li>CameraX</li>
+                        <li>ExoPlayer</li>
+                    </ul>
+
+                    <h4 class="about__group">Cross-platform</h4>
+                    <ul class="chips">
+                        <li>KMP</li>
+                        <li>CMP</li>
+                        <li>Flutter</li>
+                    </ul>
+
+                    <h4 class="about__group">Backend &amp; Tools</h4>
+                    <ul class="chips">
+                        <li>Firebase</li>
+                        <li>REST APIs</li>
+                        <li>Mapbox</li>
+                        <li>Git/GitHub</li>
+                        <li>Figma</li>
+                        <li>Python</li>
+                        <li>Flask</li>
+                        <li>Node.js</li>
+                        <li>Spring Boot</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <!--==================== CONTACT ====================-->
         <section class="contact section" id="contact">
-            <h2 class="section__title">CONTACT ME</h2>
+            <h2 class="section__title">Let's work together</h2>
 
             <div class="contact__container container grid">
-                <form action="" class="contact__form grid" id="contact-form">
+                <ul class="contact__links">
+                    <li>
+                        <a href="mailto:contactadnanaslam@proton.me" class="contact__link">
+                            <i class="ri-mail-line"></i>
+                            <span>contactadnanaslam@proton.me</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/923095221463" target="_blank" rel="noopener" class="contact__link">
+                            <i class="ri-whatsapp-line"></i>
+                            <span>+92 309 5221463 (WhatsApp)</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/adnanaslamdev/" target="_blank" rel="noopener"
+                            class="contact__link">
+                            <i class="ri-linkedin-box-line"></i>
+                            <span>linkedin.com/in/adnanaslamdev</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/adnanaslamdev" target="_blank" rel="noopener"
+                            class="contact__link">
+                            <i class="ri-github-line"></i>
+                            <span>github.com/adnanaslamdev</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <form class="contact__form grid" id="contact-form">
                     <div class="contact__group grid">
-                        <input type="text" name="user_name" placeholder="Name" required class="contact__input">
-                        <input type="email" name="user_email" placeholder="Email" required class="contact__input">
+                        <input type="text" name="user_name" placeholder="Name" aria-label="Your name" required
+                            autocomplete="name" class="contact__input">
+                        <input type="email" name="user_email" placeholder="Email" aria-label="Your email" required
+                            autocomplete="email" class="contact__input">
                     </div>
-                    <textarea name="user_message" placeholder="Message" class="contact__input contact__area"></textarea>
+
+                    <select name="project_type" aria-label="Project type" required class="contact__input contact__select">
+                        <option value="" disabled selected>Project type</option>
+                        <option>Android app</option>
+                        <option>Cross-platform app</option>
+                        <option>Maintenance/Support</option>
+                        <option>Other</option>
+                    </select>
+
+                    <textarea name="user_message" placeholder="Tell me about your project" aria-label="Message"
+                        required class="contact__input contact__area"></textarea>
 
                     <button type="submit" class="button contact__button">Send Message</button>
 
-                    <p class="contact__message" id="contact-message"></p>
+                    <p class="contact__message" id="contact-message" role="status"></p>
                 </form>
             </div>
         </section>
@@ -446,52 +690,34 @@
     <footer class="footer">
         <div class="footer__container container grid">
             <div class="footer__content grid">
-                <a href="#" class="footer__logo">Adnan</a>
+                <a href="#home" class="footer__logo">Adnan</a>
 
                 <ul class="footer__links">
-                    <li>
-                        <a href="#home" class="footer__link">Home</a>
-                    </li>
-                    <li>
-                        <a href="#projects" class="footer__link">Projects</a>
-                    </li>
-                    <li>
-                        <a href="#services" class="footer__link">Services</a>
-                    </li>
+                    <li><a href="#home" class="footer__link">Home</a></li>
+                    <li><a href="#work" class="footer__link">Work</a></li>
+                    <li><a href="#services" class="footer__link">Services</a></li>
+                    <li><a href="#experience" class="footer__link">Experience</a></li>
+                    <li><a href="#about" class="footer__link">About</a></li>
+                    <li><a href="#contact" class="footer__link">Contact</a></li>
                 </ul>
             </div>
 
-            <div class="footer__social">
-                <a href="https://www.facebook.com/share/19AVYwhcNU/" target="_blank" class="footer__social-link">
-                    <i class="ri-facebook-circle-line"></i>
-                </a>
-                <a href="https://www.instagram.com/adnandani096?igsh=MWU3eG9yaTZ4cG56Nw==" target="_blank"
-                    class="footer__social-link">
-                    <i class="ri-instagram-line"></i>
-                </a>
-                <a href="https://x.com/adnandani096?t=lDRLVUYK6GxysHWDowUL9w&s=09" target="_blank"
-                    class="footer__social-link">
-                    <i class="ri-twitter-x-line"></i>
-                </a>
-            </div>
+            <a href="#home" class="footer__top">Back to top <i class="ri-arrow-up-line"></i></a>
         </div>
 
         <span class="footer__copy">
-            &#169; All Rights Reserved By Bedimcode
+            &#169; 2026 Adnan Aslam
         </span>
     </footer>
 
     <!--========== SCROLL UP ==========-->
-    <a href="" class="scrollup" id="scroll-up">
+    <a href="#home" class="scrollup" id="scroll-up" aria-label="Back to top">
         <i class="ri-arrow-up-line"></i>
     </a>
 
 
     <!--=============== SCROLLREVEAL ===============-->
     <script src="js/scrollreveal.min.js"></script>
-
-    <!--=============== EMAIL JS ===============-->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <!--=============== MAIN JS ===============-->
     <script src="js/main.js"></script>

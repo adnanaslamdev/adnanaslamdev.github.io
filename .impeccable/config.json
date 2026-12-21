@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-20T16:53:15.570Z",
+        "reason": "user confirmed: asked for a green pulsing dot on the availability badge; animation is disabled under prefers-reduced-motion"
+      }
+    ]
+  }
+}
